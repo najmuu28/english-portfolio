@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Editorial portrait placeholder">
+  <rect width="800" height="1000" fill="#0A0A0A" />
+  <rect x="24" y="24" width="752" height="952" fill="none" stroke="#73716A" stroke-width="3" stroke-dasharray="14 10" />
+  <rect x="0" y="180" width="96" height="26" fill="#B8160E" />
+  <rect x="704" y="794" width="96" height="26" fill="#B8160E" />
+  <circle cx="400" cy="360" r="115" fill="none" stroke="#73716A" stroke-width="2" />
+  <path d="M240 610 C270 500, 530 500, 560 610" fill="none" stroke="#73716A" stroke-width="2" />
+  <text x="64" y="710" fill="#FF4A3D" font-family="monospace" font-size="24" font-weight="600">IMAGE SLOT 02 / 4:5</text>
+  <text x="64" y="766" fill="#F3F2ED" font-family="sans-serif" font-size="38" font-weight="800">EDITORIAL PORTRAIT</text>
+  <text x="64" y="814" fill="#C8C6BE" font-family="sans-serif" font-size="24">Replace with a portrait or study photo in</text>
+  <text x="64" y="850" fill="#C8C6BE" font-family="monospace" font-size="22">src="images/editorial-portrait.svg"</text>
+</svg>

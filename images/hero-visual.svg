@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Hero image placeholder">
+  <rect width="800" height="800" fill="#111111" />
+  <rect x="24" y="24" width="752" height="752" fill="none" stroke="#F3F2ED" stroke-width="3" stroke-dasharray="14 10" />
+  <line x1="24" y1="24" x2="96" y2="24" stroke="#B8160E" stroke-width="8" />
+  <line x1="704" y1="776" x2="776" y2="776" stroke="#B8160E" stroke-width="8" />
+  <circle cx="400" cy="310" r="110" fill="none" stroke="#73716A" stroke-width="2" />
+  <line x1="400" y1="168" x2="400" y2="452" stroke="#73716A" stroke-width="2" />
+  <line x1="258" y1="310" x2="542" y2="310" stroke="#73716A" stroke-width="2" />
+  <text x="64" y="545" fill="#FF4A3D" font-family="monospace" font-size="24" font-weight="600">IMAGE SLOT 01 / 1:1</text>
+  <text x="64" y="600" fill="#F3F2ED" font-family="sans-serif" font-size="38" font-weight="800">HERO VISUAL PLACEHOLDER</text>
+  <text x="64" y="648" fill="#C8C6BE" font-family="sans-serif" font-size="24">Drop your image into images/ and update</text>
+  <text x="64" y="682" fill="#C8C6BE" font-family="monospace" font-size="22">src="images/hero-visual.svg"</text>
+</svg>

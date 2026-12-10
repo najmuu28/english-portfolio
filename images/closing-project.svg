@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-label="Closing portfolio artifact placeholder">
+  <rect width="960" height="720" fill="#151515" />
+  <rect x="24" y="24" width="912" height="672" fill="none" stroke="#73716A" stroke-width="3" stroke-dasharray="14 10" />
+  <rect x="64" y="88" width="220" height="14" fill="#B8160E" />
+  <rect x="64" y="132" width="340" height="190" fill="none" stroke="#73716A" stroke-width="2" />
+  <line x1="64" y1="132" x2="404" y2="322" stroke="#73716A" stroke-width="1.5" />
+  <line x1="404" y1="132" x2="64" y2="322" stroke="#73716A" stroke-width="1.5" />
+  <text x="64" y="456" fill="#FF4A3D" font-family="monospace" font-size="24" font-weight="600">IMAGE SLOT 03 / 4:3</text>
+  <text x="64" y="514" fill="#F3F2ED" font-family="sans-serif" font-size="40" font-weight="800">PROJECT ARTIFACT PLACEHOLDER</text>
+  <text x="64" y="564" fill="#C8C6BE" font-family="sans-serif" font-size="25">Replace with a notebook, essay, or slide photo in</text>
+  <text x="64" y="602" fill="#C8C6BE" font-family="monospace" font-size="23">src="images/closing-project.svg"</text>
+</svg>
